@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "title": "Classic White T-Shirt",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+    "dis": "Premium cotton t-shirt with a comfortable fit",
+    "price": 29.99
+  },
+  {
+    "id": 2,
+    "title": "Slim Fit Jeans",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400",
+    "dis": "Dark wash denim jeans with stretch fabric",
+    "price": 79.99
+  },
+  {
+    "id": 3,
+    "title": "Leather Jacket",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400",
+    "dis": "Genuine leather jacket with zipper details",
+    "price": 299.99
+  },
+  {
+    "id": 4,
+    "title": "Summer Floral Dress",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400",
+    "dis": "Light and breezy floral print dress",
+    "price": 89.99
+  },
+  {
+    "id": 5,
+    "title": "Wool Sweater",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400",
+    "dis": "Cozy merino wool sweater for cold days",
+    "price": 119.99
+  },
+  {
+    "id": 6,
+    "title": "Cargo Pants",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400",
+    "dis": "Utility cargo pants with multiple pockets",
+    "price": 69.99
+  },
+  {
+    "id": 7,
+    "title": "Button-Up Shirt",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400",
+    "dis": "Formal button-up shirt in crisp cotton",
+    "price": 59.99
+  },
+  {
+    "id": 8,
+    "title": "Athletic Hoodie",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400",
+    "dis": "Comfortable hoodie with drawstring hood",
+    "price": 54.99
+  },
+  {
+    "id": 9,
+    "title": "Maxi Skirt",
+    "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400",
+    "dis": "Flowing maxi skirt in solid colors",
+    "price": 49.99
+  },
+  {
+    "id": 10,
+    "title": "Denim Jacket",
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400",
+    "dis": "Classic denim jacket with button closure",
+    "price": 89.99
+  },
+  {
+    "id": 11,
+    "title": "Sports Shorts",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400",
+    "dis": "Lightweight athletic shorts with pockets",
+    "price": 34.99
+  },
+  {
+    "id": 12,
+    "title": "Blazer",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400",
+    "dis": "Professional blazer for business wear",
+    "price": 159.99
+  },
+  {
+    "id": 13,
+    "title": "Graphic Tee",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400",
+    "dis": "Trendy graphic print t-shirt",
+    "price": 39.99
+  },
+  {
+    "id": 14,
+    "title": "Yoga Pants",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400",
+    "dis": "Stretchy yoga pants for workouts",
+    "price": 44.99
+  },
+  {
+    "id": 15,
+    "title": "Trench Coat",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400",
+    "dis": "Elegant trench coat with belt",
+    "price": 189.99
+  },
+  {
+    "id": 16,
+    "title": "Polo Shirt",
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400",
+    "dis": "Classic polo shirt in various colors",
+    "price": 49.99
+  },
+  {
+    "id": 17,
+    "title": "Chinos",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400",
+    "dis": "Versatile chino pants for casual wear",
+    "price": 64.99
+  },
+  {
+    "id": 18,
+    "title": "Tank Top",
+    "image": "https://images.unsplash.com/photo-1612681621979-fffe5920dbe4?w=400",
+    "dis": "Breathable tank top for summer",
+    "price": 24.99
+  },
+  {
+    "id": 19,
+    "title": "Cardigan",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400",
+    "dis": "Soft knit cardigan with buttons",
+    "price": 74.99
+  },
+  {
+    "id": 20,
+    "title": "Mini Skirt",
+    "image": "https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400",
+    "dis": "Stylish mini skirt for going out",
+    "price": 39.99
+  },
+  {
+    "id": 21,
+    "title": "Puffer Jacket",
+    "image": "https://images.unsplash.com/photo-1548126032-079166d5e7de?w=400",
+    "dis": "Insulated puffer jacket for winter",
+    "price": 149.99
+  },
+  {
+    "id": 22,
+    "title": "Henley Shirt",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400",
+    "dis": "Long-sleeve henley with button placket",
+    "price": 44.99
+  },
+  {
+    "id": 23,
+    "title": "Wide-Leg Pants",
+    "image": "https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=400",
+    "dis": "Comfortable wide-leg trousers",
+    "price": 69.99
+  },
+  {
+    "id": 24,
+    "title": "Crop Top",
+    "image": "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=400",
+    "dis": "Trendy crop top for casual outfits",
+    "price": 29.99
+  },
+  {
+    "id": 25,
+    "title": "Peacoat",
+    "image": "https://images.unsplash.com/photo-1544441892-794166f1e3be?w=400",
+    "dis": "Double-breasted peacoat in navy",
+    "price": 199.99
+  },
+  {
+    "id": 26,
+    "title": "V-Neck Sweater",
+    "image": "https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=400",
+    "dis": "Classic v-neck sweater in wool blend",
+    "price": 79.99
+  },
+  {
+    "id": 27,
+    "title": "Leggings",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400",
+    "dis": "High-waisted athletic leggings",
+    "price": 39.99
+  },
+  {
+    "id": 28,
+    "title": "Flannel Shirt",
+    "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400",
+    "dis": "Plaid flannel shirt for layering",
+    "price": 54.99
+  },
+  {
+    "id": 29,
+    "title": "Pencil Skirt",
+    "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400",
+    "dis": "Professional pencil skirt with slit",
+    "price": 59.99
+  },
+  {
+    "id": 30,
+    "title": "Bomber Jacket",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400",
+    "dis": "Classic bomber jacket with ribbed cuffs",x
+    "price": 129.99
+  },
+  {
+    "id": 31,
+    "title": "Turtleneck",
+    "image": "https://images.unsplash.com/photo-1609873814058-a8928f60b3bd?w=400",
+    "dis": "Warm turtleneck sweater for winter",
+    "price": 64.99
+  },
+  {
+    "id": 32,
+    "title": "Sweatpants",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400",
+    "dis": "Comfortable jogger sweatpants",
+    "price": 49.99
+  },
+  {
+    "id": 33,
+    "title": "Blouse",
+    "image": "https://images.unsplash.com/photo-1564257577220-f0b8c7700be7?w=400",
+    "dis": "Elegant silk blouse with tie neck",
+    "price": 89.99
+  },
+  {
+    "id": 34,
+    "title": "Track Jacket",
+    "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=400",
+    "dis": "Sporty track jacket with stripes",
+    "price": 74.99
+  },
+  {
+    "id": 35,
+    "title": "Midi Dress",
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400",
+    "dis": "Versatile midi dress for any occasion",
+    "price": 94.99
+  },
+  {
+    "id": 36,
+    "title": "Crewneck Sweatshirt",
+    "image": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400",
+    "dis": "Classic crewneck sweatshirt in fleece",
+    "price": 44.99
+  },
+  {
+    "id": 37,
+    "title": "Dress Pants",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400",
+    "dis": "Formal dress pants with pressed crease",
+    "price": 84.99
+  },
+  {
+    "id": 38,
+    "title": "Romper",
+    "image": "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?w=400",
+    "dis": "One-piece romper for summer fun",
+    "price": 69.99
+  },
+  {
+    "id": 39,
+    "title": "Windbreaker",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400",
+    "dis": "Lightweight windbreaker jacket",
+    "price": 59.99
+  },
+  {
+    
+    "id": 40,
+    "title": "Overalls",
+    "image": "https://images.unsplash.com/photo-1582418702059-97ebafb35d09?w=400",
+    "dis": "Classic denim overalls with adjustable straps",
+    "price": 94.99
+  }
+]
